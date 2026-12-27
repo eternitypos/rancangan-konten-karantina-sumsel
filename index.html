@@ -378,14 +378,14 @@ function tampil(d){
   const pilarOpsi=[...new Set(D.hari.map(h=>h.pilar).filter(Boolean))];
   document.getElementById("isi").innerHTML=`
   <header><div class="kecil">Karantina Sumatera Selatan</div><h1>${esc(d.judul)}</h1><p>${esc(d.periode)}</p></header>
-  <main><span class="label">Bisa diedit — perubahan tersimpan ke GitHub, ruang Muse menariknya lewat tombol Sinkron GitHub</span>
+  <main><span class="label">Edit utama di ruang Muse — halaman ini ikut terbarui otomatis</span>
   <div class="toolbar">
     <button class="btn kuning" id="btn-simpan">Simpan ke GitHub</button>
     <button class="btn" id="btn-tambah">+ Tambah konten</button>
     <button class="btn" id="btn-csv">Ekspor CSV</button>
     <span id="status-simpan"></span>
   </div>
-  <div class="panel-token" id="panel-token">
+  <details><summary style="cursor:pointer;color:#5b6b62;font-size:13px">Pengaturan lanjutan (token GitHub, boleh diabaikan)</summary><div class="panel-token" id="panel-token">
     <b>Token GitHub untuk menyimpan</b> — sekali saja, tersimpan hanya di browser ini dan hanya dikirim ke api.github.com.
     <ol>
       <li>Buka <a href="https://github.com/settings/tokens?type=beta" target="_blank" rel="noopener">github.com/settings/tokens?type=beta</a>, klik <b>Generate new token</b>.</li>
@@ -397,7 +397,7 @@ function tampil(d){
     <div class="aksi"><button class="btn kecil utama" id="btn-token">Simpan token di browser ini</button>
     <button class="btn kecil merah" id="btn-lupa-token">Lupakan token</button>
     <span id="status-token"></span></div>
-  </div>
+  </div></details>
   <p>${esc(d.aturan)}</p>
   <nav><button data-t="kalender" class="aktif">Kalender 7 Hari</button><button data-t="bank">Bank Gaya</button><button data-t="pilar">Pilar Konten</button></nav>
   <section id="tab-kalender">
