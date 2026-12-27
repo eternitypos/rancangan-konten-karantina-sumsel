@@ -378,7 +378,7 @@ function tampil(d){
   const pilarOpsi=[...new Set(D.hari.map(h=>h.pilar).filter(Boolean))];
   document.getElementById("isi").innerHTML=`
   <header><div class="kecil">Karantina Sumatera Selatan</div><h1>${esc(d.judul)}</h1><p>${esc(d.periode)}</p></header>
-  <main><span class="label">Edit utama di ruang Muse — halaman ini ikut terbarui otomatis</span>
+  <main><span class="label">Edit di spreadsheet Kalender Konten Humas — halaman ini ikut terbarui otomatis</span>
   <div class="toolbar">
     <button class="btn kuning" id="btn-simpan">Simpan ke GitHub</button>
     <button class="btn" id="btn-tambah">+ Tambah konten</button>
@@ -399,7 +399,7 @@ function tampil(d){
     <span id="status-token"></span></div>
   </div></details>
   <p>${esc(d.aturan)}</p>
-  <nav><button data-t="kalender" class="aktif">Kalender 7 Hari</button><button data-t="bank">Bank Gaya</button><button data-t="pilar">Pilar Konten</button></nav>
+  
   <section id="tab-kalender">
     <div id="ringkasan"></div>
     <div class="toolbar" role="group" aria-label="Pilihan tampilan">
@@ -416,9 +416,7 @@ function tampil(d){
       <select id="f-status"><option value="">Semua status</option>${STATUS.map(s=>`<option>${s}</option>`).join("")}</select>
     </div>
     <div id="wadah-view"></div>
-    <h2>Cadangan</h2><p>${esc(d.cadangan)}</p></section>
-  <section id="tab-bank" class="sembunyi"><h2>Sistem A / B / C</h2><div class="grid">${sistem}</div><h2>10 Teknik Baru</h2><div class="grid">${teknik}</div></section>
-  <section id="tab-pilar" class="sembunyi"><div class="grid">${pilar}</div></section></main>
+    <h2>Cadangan</h2><p>${esc(d.cadangan)}</p></section></main>
   <footer>#JagaHayati JagaMasaDepan · KITO PACAK!</footer>`;
   gambarUlang();
   document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
