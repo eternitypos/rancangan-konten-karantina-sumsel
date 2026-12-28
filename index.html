@@ -376,10 +376,6 @@ function eksporCsv(){
 }
 function tampil(d){
   D=normalisasi(d);
-  const sistem=d.sistem.map(s=>`<article class="kartu"><h3>${esc(s.nama)}</h3><p class="baris">${esc(s.isi)}</p></article>`).join("");
-  const teknik=d.teknik.map(t=>`<article class="kartu"><div class="tgl">Teknik ${t.n} · ${esc(t.sumber)}</div><h3>${esc(t.nama)}</h3>
-  <p class="baris"><b>Dipakai untuk:</b> ${esc(t.pakai)}</p><p class="baris"><b>Hati-hati:</b> ${esc(t.jangan)}</p></article>`).join("");
-  const pilar=d.pilar.map(p=>`<article class="kartu"><h3>${esc(p.nama)}</h3><p class="baris">${esc(p.isi)}</p></article>`).join("");
   const pilarOpsi=[...new Set(D.hari.map(h=>h.pilar).filter(Boolean))];
   document.getElementById("isi").innerHTML=`
   <header><div class="kecil">Karantina Sumatera Selatan</div><h1>${esc(d.judul)}</h1><p>${esc(d.periode)}</p></header>
@@ -420,13 +416,9 @@ function tampil(d){
       <select id="f-periode"><option value="minggu">Minggu ini</option><option value="bulan">Bulan ini</option><option value="bulandepan">Bulan depan</option><option value="semua">Semua periode</option></select><select id="f-status"><option value="">Semua status</option>${STATUS.map(s=>`<option>${s}</option>`).join("")}</select>
     </div>
     <div id="wadah-view"></div>
-    <h2>Cadangan</h2><p>${esc(d.cadangan)}</p></section></main>
+  </section></main>
   <footer>#JagaHayati JagaMasaDepan · KITO PACAK!</footer>`;
   gambarUlang();
-  document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
-    document.querySelectorAll("nav button").forEach(x=>x.classList.toggle("aktif",x===b));
-    ["kalender","bank","pilar"].forEach(t=>document.getElementById("tab-"+t).classList.toggle("sembunyi",t!==b.dataset.t));
-  });
   document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{F.view=b.dataset.view;gambarUlang();});
   const ikat=(id,k,ev)=>document.getElementById(id).addEventListener(ev,e=>{F[k]=e.target.value;gambarUlang();});
   ikat("f-periode","periode","change");ikat("f-cari","cari","input");ikat("f-pilar","pilar","change");ikat("f-platform","platform","change");

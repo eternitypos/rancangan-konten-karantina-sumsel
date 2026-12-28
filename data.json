@@ -1,527 +1,417 @@
 {
-  "aturan": "1 konten utama/hari, lengkap Facebook + Instagram + TikTok (hook/caption disesuaikan), carousel 1080×1350, ritme grid A foto / B krem / C hijau / teknik baru bergantian. Jam usulan, sesuaikan jadwal kegiatan nyata; berita kegiatan mendadak menggeser slot edukasi, bukan menumpuk. Angka/data tahun hanya dari rekap terverifikasi. Ucapan resmi cek template tim pusat dulu. Tidak posting tanpa persetujuan Ardi.",
-  "cadangan": "Slot Selasa/Rabu/Sabtu digeser sehari bila ada berita kegiatan; kaleidoskop 31 Des dan ucapan 1 Jan tidak digeser. Tiap konten ukur save/share/komentar pertanyaan, bukan cuma like; teknik yang menang diulang minggu berikutnya dengan topik beda.",
-  "hari": [
-    {
-      "aset": "Slide v2 + caption siap; ganti logo resmi/foto asli bila ada",
-      "cta": "Konsultasi/lapor sebelum ekspor",
-      "hari": "Senin",
-      "hook": "Kopi Sumsel, dari kebun kita ke cangkir dunia",
-      "isi": "Kopi robusta IG Semendo, Empat Lawang, Pagar Alam, OKU Selatan + liberika. Ekspor Pasal 34 UU 21/2019: sertifikat kesehatan tumbuhan, tempat pengeluaran ditetapkan, lapor & serahkan ke pejabat; pembebasan bila bebas OPTK.",
-      "jam": "19.00",
-      "judul": "Komoditas Sumsel Mendunia: Kopi",
-      "pilar": "Komoditas Sumsel Mendunia",
-      "status": "Review",
-      "story": "Polling: Kopi favoritmu robusta atau liberika?",
-      "tanggal": "28 Des 2026",
-      "teknik": "Carousel 6 slide A cover + B/C isi (sudah jadi v2). Arahan: 6 slide: hook, 4 daerah IG, liberika, 3 kewajiban ekspor Pasal 34, pemeriksaan dokumen+kesehatan tumbuhan, CTA konsultasi. Jangan janji pasti dilepas.",
-      "thumbnail": "assets/senin-slide-1.jpg",
-      "referensi": [
-        "assets/senin-slide-1.jpg",
-        "assets/senin-slide-2.jpg",
-        "assets/senin-slide-3.jpg",
-        "assets/senin-slide-4.jpg",
-        "assets/senin-slide-5.jpg",
-        "assets/senin-slide-6.jpg"
-      ],
-      "format": "Carousel",
-      "caption": {
-        "facebook": "Kopi Sumsel mendunia, dari kebun kita ke cangkir dunia. Sebelum ekspor, penuhi Pasal 34 UU 21/2019: sertifikat kesehatan tumbuhan, lewat tempat pengeluaran yang ditetapkan, lapor dan serahkan ke Pejabat Karantina. Punya kopi siap ekspor? Konsultasi dan lapor dulu ke Karantina Sumsel.",
-        "instagram": "Kopi Sumsel mendunia, dari kebun kita ke cangkir dunia. Sebelum ekspor, penuhi Pasal 34 UU 21/2019: sertifikat kesehatan tumbuhan, lewat tempat pengeluaran yang ditetapkan, lapor dan serahkan ke Pejabat Karantina. Punya kopi siap ekspor? Konsultasi dan lapor dulu ke Karantina Sumsel.",
-        "tiktok": "Kopi Sumsel mendunia, dari kebun kita ke cangkir dunia. Sebelum ekspor, penuhi Pasal 34 UU 21/2019: sertifikat kesehatan tumbuhan, lewat tempat pengeluaran yang ditetapkan, lapor dan serahkan ke Pejabat Karantina. Punya kopi siap ekspor? Konsultasi dan lapor dulu ke Karantina Sumsel."
-      },
-      "owner": ""
-    },
-    {
-      "aset": "Foto pemeriksaan bagasi asli",
-      "cta": "Simpan",
-      "hari": "Selasa",
-      "hook": "Koper sama, nasib beda",
-      "isi": "Antar-area Pasal 35 UU 21/2019: media pembawa hewan/ikan/tumbuhan & produknya wajib sertifikat kesehatan, lewat tempat ditetapkan, lapor & serahkan. Dokumen belum lengkap bisa ditahan Pasal 44.",
-      "jam": "12.15",
-      "judul": "Beda nasib di bandara",
-      "pilar": "Lapor Dulu, Jalan Lancar",
-      "status": "Ide",
-      "story": "—",
-      "tanggal": "29 Des 2026",
-      "teknik": "Before-after belah sobek X/centang (teknik 3). Arahan: 6 adegan: hook koper, tanpa lapor ditahan, lapor diperiksa, jenis media pembawa, 3 kewajiban Pasal 35, CTA. Nada edukasi, bukan menakut-nakuti.",
-      "thumbnail": "assets/selasa-reels-1.jpg",
-      "referensi": [
-        "assets/selasa-reels-1.jpg",
-        "assets/selasa-reels-2.jpg",
-        "assets/selasa-reels-3.jpg",
-        "assets/selasa-reels-4.jpg",
-        "assets/selasa-reels-5.jpg",
-        "assets/selasa-reels-6.jpg"
-      ],
-      "format": "Reels",
-      "caption": {
-        "facebook": "Koper sama, nasib bisa beda. Bawa hewan, ikan, tumbuhan atau produknya antar-area? Pasal 35 UU 21/2019 mewajibkan sertifikat kesehatan, lewat tempat yang ditetapkan, dan lapor ke Pejabat Karantina. Lapor dulu, perjalanan lebih tenang.",
-        "instagram": "Koper sama, nasib bisa beda. Bawa hewan, ikan, tumbuhan atau produknya antar-area? Pasal 35 UU 21/2019 mewajibkan sertifikat kesehatan, lewat tempat yang ditetapkan, dan lapor ke Pejabat Karantina. Lapor dulu, perjalanan lebih tenang.",
-        "tiktok": "Koper sama, nasib bisa beda. Bawa hewan, ikan, tumbuhan atau produknya antar-area? Pasal 35 UU 21/2019 mewajibkan sertifikat kesehatan, lewat tempat yang ditetapkan, dan lapor ke Pejabat Karantina. Lapor dulu, perjalanan lebih tenang."
-      },
-      "owner": ""
-    },
-    {
-      "aset": "Foto komoditas bersih untuk cut-out label",
-      "cta": "Ragu? Tanya petugas sebelum berangkat",
-      "hari": "Rabu",
-      "hook": "Gacor di arena, tertib di perjalanan",
-      "isi": "Riding wave Kicau Mania Desember 2026: burung antar-daerah/kontes Pasal 35 UU 21/2019, sertifikat kesehatan, lewat tempat ditetapkan, lapor Pejabat Karantina; kontes Perbarantin 11/2024; satwa dilindungi bukan dipelihara/dilombakan",
-      "jam": "19.00",
-      "judul": "Gacor di arena, tertib di perjalanan",
-      "pilar": "Benteng Hayati Sumsel",
-      "status": "Ide",
-      "story": "Q&A tanya petugas",
-      "tanggal": "30 Des 2026",
-      "teknik": "Reels lucu riding wave Kicau Mania. Arahan: Reels lucu 6 adegan, hook 3 detik, audio library resmi platform bila tersedia untuk akun resmi, jangan unduh-unggah ulang lagu",
-      "thumbnail": "assets/rabu-kicau-1.jpg",
-      "referensi": [
-        "assets/rabu-kicau-1.jpg",
-        "assets/rabu-kicau-2.jpg",
-        "assets/rabu-kicau-3.jpg",
-        "assets/rabu-kicau-4.jpg",
-        "assets/rabu-kicau-5.jpg",
-        "assets/rabu-kicau-6.jpg"
-      ],
-      "format": "Reels",
-      "caption": {
-        "facebook": "Gacor di arena, tertib di perjalanan 🐦 Mau bawa burung antar-daerah atau ikut kontes? Siapkan sertifikat kesehatan, lewat tempat yang ditetapkan, dan lapor ke Pejabat Karantina. Satwa dilindungi bukan untuk dipelihara atau dilombakan. Lapor dulu, baru gacor di arena. #KarantinaSumsel #JagaHayatiJagaMasaDepan #KitoPacak",
-        "instagram": "Gacor di arena, tertib di perjalanan 🐦 Mau bawa burung antar-daerah atau ikut kontes? Siapkan sertifikat kesehatan, lewat tempat yang ditetapkan, dan lapor ke Pejabat Karantina. Satwa dilindungi bukan untuk dipelihara atau dilombakan. Lapor dulu, baru gacor di arena. #KarantinaSumsel #JagaHayatiJagaMasaDepan #KitoPacak",
-        "tiktok": "Gacor di arena, tertib di perjalanan 🐦 Mau bawa burung antar-daerah atau ikut kontes? Siapkan sertifikat kesehatan, lewat tempat yang ditetapkan, dan lapor ke Pejabat Karantina. Satwa dilindungi bukan untuk dipelihara atau dilombakan. Lapor dulu, baru gacor di arena. #KarantinaSumsel #JagaHayatiJagaMasaDepan #KitoPacak"
-      },
-      "owner": ""
-    },
-    {
-      "aset": "Foto/video kegiatan 2026 + data rekap terverifikasi",
-      "cta": "Terima kasih + ajakan lapor di 2027",
-      "hari": "Kamis",
-      "hook": "2026, Sumsel kami jaga bareng",
-      "isi": "Kaleidoskop tanpa angka karangan: cegah HPHK/HPIK/OPTK, sertifikasi antar-area & ekspor, pengawasan tempat ditetapkan, peran masyarakat melapor.",
-      "jam": "20.00",
-      "judul": "Kaleidoskop 2026",
-      "pilar": "Layanan dan Momen Sumsel",
-      "status": "Ide",
-      "story": "—",
-      "tanggal": "31 Des 2026",
-      "teknik": "Reel kaleidoskop + carousel bento maks 4 kartu (teknik 8). Arahan: 6 adegan: hook, pencegahan, layanan sertifikasi, pengawasan, sahabat karantina, terima kasih 2027 lapor dulu. Data tahun hanya dari rekap terverifikasi.",
-      "thumbnail": "assets/kamis-reels-1.jpg",
-      "referensi": [
-        "assets/kamis-reels-1.jpg",
-        "assets/kamis-reels-2.jpg",
-        "assets/kamis-reels-3.jpg",
-        "assets/kamis-reels-4.jpg",
-        "assets/kamis-reels-5.jpg",
-        "assets/kamis-reels-6.jpg"
-      ],
-      "format": "Reels",
-      "caption": {
-        "facebook": "2026, Sumsel kami jaga bareng. Terima kasih Sahabat Karantina yang sudah melapor dan mematuhi ketentuan. Di 2027, lapor dulu sebelum media pembawa dilalulintaskan.",
-        "instagram": "2026, Sumsel kami jaga bareng. Terima kasih Sahabat Karantina yang sudah melapor dan mematuhi ketentuan. Di 2027, lapor dulu sebelum media pembawa dilalulintaskan.",
-        "tiktok": "2026, Sumsel kami jaga bareng. Terima kasih Sahabat Karantina yang sudah melapor dan mematuhi ketentuan. Di 2027, lapor dulu sebelum media pembawa dilalulintaskan."
-      },
-      "owner": ""
-    },
-    {
-      "aset": "Template resmi tim pusat bila ada",
-      "cta": "—",
-      "hari": "Jumat",
-      "hook": "Selamat tahun baru, Sahabat Karantina",
-      "isi": "Ucapan tahun baru + makna hayati dijaga: cegah masuk/keluar/tersebarnya HPHK, HPIK, OPTK (Pasal 1). Cek template resmi tim pusat dulu.",
-      "jam": "08.00",
-      "judul": "Tahun baru, hayati tetap dijaga",
-      "pilar": "Layanan dan Momen Sumsel",
-      "status": "Ide",
-      "story": "Ucapan + stiker lokasi satpel",
-      "tanggal": "1 Jan 2027",
-      "teknik": "Tekstur kertas + stabilo + serif (teknik 5). Arahan: 3 slide kertas-serif: ucapan, hayati tetap dijaga, CTA lapor sebelum berangkat.",
-      "thumbnail": "assets/jumat-slide-1.jpg",
-      "referensi": [
-        "assets/jumat-slide-1.jpg",
-        "assets/jumat-slide-2.jpg",
-        "assets/jumat-slide-3.jpg"
-      ],
-      "format": "Carousel",
-      "caption": {
-        "facebook": "Selamat tahun baru, Sahabat Karantina. Tahun baru, hayati tetap dijaga. Bawa media pembawa? Lapor karantina dulu, perjalanan aman.",
-        "instagram": "Selamat tahun baru, Sahabat Karantina. Tahun baru, hayati tetap dijaga. Bawa media pembawa? Lapor karantina dulu, perjalanan aman.",
-        "tiktok": "Selamat tahun baru, Sahabat Karantina. Tahun baru, hayati tetap dijaga. Bawa media pembawa? Lapor karantina dulu, perjalanan aman."
-      },
-      "owner": ""
-    },
-    {
-      "aset": "Foto kebun/produk karet asli",
-      "cta": "Pelaku usaha konsultasi",
-      "hari": "Sabtu",
-      "hook": "Dari kebun karet Sumsel, ke pabrik dunia",
-      "isi": "Karet ekspor Pasal 34 UU 21/2019: sertifikat kesehatan tumbuhan/fitosanitari, tempat pengeluaran ditetapkan, lapor & serahkan; pemeriksaan deteksi OPTK.",
-      "jam": "10.00",
-      "judul": "Komoditas 02: Karet Sumsel",
-      "pilar": "Komoditas Sumsel Mendunia",
-      "status": "Ide",
-      "story": "—",
-      "tanggal": "2 Jan 2027",
-      "teknik": "Zona judul hijau tua + kicker KOMODITAS 02/12 (teknik 6), satu slide tiket ekspor (teknik 4). Arahan: 5 adegan: hook kebun ke pabrik dunia, sadap, lapor di tempat pengeluaran, pemeriksaan & sertifikat, CTA konsultasi pelaku usaha.",
-      "thumbnail": "assets/sabtu-reels-1.jpg",
-      "referensi": [
-        "assets/sabtu-reels-1.jpg",
-        "assets/sabtu-reels-2.jpg",
-        "assets/sabtu-reels-3.jpg",
-        "assets/sabtu-reels-4.jpg",
-        "assets/sabtu-reels-5.jpg"
-      ],
-      "format": "Reels",
-      "caption": {
-        "facebook": "Dari kebun karet Sumsel ke pabrik dunia. Sebelum kirim/ekspor, penuhi ketentuan Pasal 34 UU 21/2019 dan konsultasikan ke Karantina Sumsel.",
-        "instagram": "Dari kebun karet Sumsel ke pabrik dunia. Sebelum kirim/ekspor, penuhi ketentuan Pasal 34 UU 21/2019 dan konsultasikan ke Karantina Sumsel.",
-        "tiktok": "Dari kebun karet Sumsel ke pabrik dunia. Sebelum kirim/ekspor, penuhi ketentuan Pasal 34 UU 21/2019 dan konsultasikan ke Karantina Sumsel."
-      },
-      "owner": ""
-    },
-    {
-      "aset": "Mockup HP ilustrasi",
-      "cta": "Cek kanal resmi @karantinasumateraselatan",
-      "hari": "Minggu",
-      "hook": "Dapat info begini? Cek dulu",
-      "isi": "Waspada info palsu: cek kanal resmi. Info benar: Pasal 33 impor, 34 ekspor, 35 antar-area, tiga kewajiban yang sama.",
-      "jam": "19.00",
-      "judul": "WASPADA: jangan asal percaya info karantina",
-      "pilar": "Benteng Hayati Sumsel",
-      "status": "Ide",
-      "story": "Kuis mitos/fakta 3 soal",
-      "tanggal": "3 Jan 2027",
-      "teknik": "Poster satu kata (teknik 10) + stempel & screenshot bukti mockup HP (teknik 2). Arahan: 5 slide: poster WASPADA, contoh pesan ilustrasi, jangan teruskan, ringkasan Pasal 33/34/35, CTA cek akun resmi.",
-      "thumbnail": "assets/minggu-slide-1.jpg",
-      "referensi": [
-        "assets/minggu-slide-1.jpg",
-        "assets/minggu-slide-2.jpg",
-        "assets/minggu-slide-3.jpg",
-        "assets/minggu-slide-4.jpg",
-        "assets/minggu-slide-5.jpg"
-      ],
-      "format": "Carousel",
-      "caption": {
-        "facebook": "Dapat info karantina yang meragukan? Cek dulu di kanal resmi sebelum diteruskan. Ketentuan intinya ada di Pasal 33, 34, dan 35 UU 21/2019.",
-        "instagram": "Dapat info karantina yang meragukan? Cek dulu di kanal resmi sebelum diteruskan. Ketentuan intinya ada di Pasal 33, 34, dan 35 UU 21/2019.",
-        "tiktok": "Dapat info karantina yang meragukan? Cek dulu di kanal resmi sebelum diteruskan. Ketentuan intinya ada di Pasal 33, 34, dan 35 UU 21/2019."
-      },
-      "owner": ""
-    },
-    {
-      "aset": "Petugas + warga, segel contoh bukan dokumen asli",
-      "cta": "Konsultasi/lapor sebelum ekspor",
-      "hari": "Senin",
-      "hook": "Segelnya jangan dibuka, bestie",
-      "isi": "Perbarantin 9/2024 Pasal 12-13: segel tanda pengaman bernomor, hanya pejabat membuka",
-      "jam": "19.00",
-      "judul": "Segelnya jangan dibuka, bestie",
-      "pilar": "Lapor Dulu, Jalan Lancar",
-      "status": "Ide",
-      "story": "Polling: Kopi favoritmu robusta atau liberika?",
-      "tanggal": "2027-01-04",
-      "teknik": "Arahan: 6 adegan sketsa freeze-frame, punchline tengah, edukasi segel di akhir",
-      "thumbnail": "assets/senin2-reels-1.jpg",
-      "referensi": [
-        "assets/senin2-reels-1.jpg",
-        "assets/senin2-reels-2.jpg",
-        "assets/senin2-reels-3.jpg",
-        "assets/senin2-reels-4.jpg",
-        "assets/senin2-reels-5.jpg",
-        "assets/senin2-reels-6.jpg"
-      ],
-      "format": "Reels",
-      "caption": {
-        "facebook": "",
-        "instagram": "",
-        "tiktok": ""
-      },
-      "owner": ""
-    },
-    {
-      "aset": "Referensi lengkap 5 slide",
-      "cta": "Konsultasi/lapor sebelum ekspor",
-      "hari": "Selasa",
-      "hook": "Yang tidak boleh ikut pulang",
-      "isi": "Media pembawa dilarang Perbarantin 2/2025",
-      "jam": "12.15",
-      "judul": "Yang tidak boleh ikut pulang",
-      "pilar": "Benteng Hayati Sumsel",
-      "status": "Ide",
-      "story": "Polling: Kopi favoritmu robusta atau liberika?",
-      "tanggal": "2027-01-05",
-      "teknik": "Arahan: 5 slide daftar dilarang + alasan HPHK/HPIK/OPTK",
-      "thumbnail": "assets/selasa2-slide-1.jpg",
-      "referensi": [
-        "assets/selasa2-slide-1.jpg",
-        "assets/selasa2-slide-2.jpg",
-        "assets/selasa2-slide-3.jpg",
-        "assets/selasa2-slide-4.jpg",
-        "assets/selasa2-slide-5.jpg"
-      ],
-      "format": "Carousel",
-      "caption": {
-        "facebook": "",
-        "instagram": "",
-        "tiktok": ""
-      },
-      "owner": ""
-    },
-    {
-      "aset": "Kucing/pet cargo, petugas",
-      "cta": "Konsultasi/lapor sebelum ekspor",
-      "hari": "Rabu",
-      "hook": "Kucingku introvert, tetap harus lapor",
-      "isi": "Kirim hewan kesayangan antar-area Pasal 35 UU 21/2019",
-      "jam": "19.00",
-      "judul": "Kucingku introvert, tetap harus lapor",
-      "pilar": "Lapor Dulu, Jalan Lancar",
-      "status": "Ide",
-      "story": "Polling: Kopi favoritmu robusta atau liberika?",
-      "tanggal": "2027-01-06",
-      "teknik": "Arahan: 6 adegan pet cargo + checklist sertifikat kesehatan",
-      "thumbnail": "assets/rabu2-reels-1.jpg",
-      "referensi": [
-        "assets/rabu2-reels-1.jpg",
-        "assets/rabu2-reels-2.jpg",
-        "assets/rabu2-reels-3.jpg",
-        "assets/rabu2-reels-4.jpg",
-        "assets/rabu2-reels-5.jpg",
-        "assets/rabu2-reels-6.jpg"
-      ],
-      "format": "Reels",
-      "caption": {
-        "facebook": "",
-        "instagram": "",
-        "tiktok": ""
-      },
-      "owner": ""
-    },
-    {
-      "aset": "Referensi lengkap 5 slide",
-      "cta": "Konsultasi/lapor sebelum ekspor",
-      "hari": "Kamis",
-      "hook": "Kamu pikir biaya karantina mahal?",
-      "isi": "PNBP PMK 27/2024 transparan",
-      "jam": "19.00",
-      "judul": "Kamu pikir biaya karantina mahal?",
-      "pilar": "Layanan dan Momen Sumsel",
-      "status": "Ide",
-      "story": "Polling: Kopi favoritmu robusta atau liberika?",
-      "tanggal": "2027-01-07",
-      "teknik": "Arahan: 5 slide tarif resmi, jangan karang angka, cek tarif komoditas",
-      "thumbnail": "assets/kamis2-slide-1.jpg",
-      "referensi": [
-        "assets/kamis2-slide-1.jpg",
-        "assets/kamis2-slide-2.jpg",
-        "assets/kamis2-slide-3.jpg",
-        "assets/kamis2-slide-4.jpg",
-        "assets/kamis2-slide-5.jpg"
-      ],
-      "format": "Carousel",
-      "caption": {
-        "facebook": "",
-        "instagram": "",
-        "tiktok": ""
-      },
-      "owner": ""
-    },
-    {
-      "aset": "Kostum sederhana",
-      "cta": "Konsultasi/lapor sebelum ekspor",
-      "hari": "Jumat",
-      "hook": "POV: kamu hama gudang",
-      "isi": "Pemeriksaan deteksi OPTK Pasal 37-40",
-      "jam": "12.15",
-      "judul": "POV: kamu hama gudang",
-      "pilar": "Petugas di Lapangan",
-      "status": "Ide",
-      "story": "Polling: Kopi favoritmu robusta atau liberika?",
-      "tanggal": "2027-01-08",
-      "teknik": "Arahan: 6 adegan POV lucu, petugas kaca pembesar",
-      "thumbnail": "assets/jumat2-reels-1.jpg",
-      "referensi": [
-        "assets/jumat2-reels-1.jpg",
-        "assets/jumat2-reels-2.jpg",
-        "assets/jumat2-reels-3.jpg",
-        "assets/jumat2-reels-4.jpg",
-        "assets/jumat2-reels-5.jpg",
-        "assets/jumat2-reels-6.jpg"
-      ],
-      "format": "Reels",
-      "caption": {
-        "facebook": "",
-        "instagram": "",
-        "tiktok": ""
-      },
-      "owner": ""
-    },
-    {
-      "aset": "Referensi lengkap 5 slide",
-      "cta": "Konsultasi/lapor sebelum ekspor",
-      "hari": "Sabtu",
-      "hook": "Resolusi 2027: naik kelas ekspor",
-      "isi": "Ekspor Pasal 34, komoditas Sumsel",
-      "jam": "10.00",
-      "judul": "Resolusi 2027: naik kelas ekspor",
-      "pilar": "Komoditas Sumsel Mendunia",
-      "status": "Ide",
-      "story": "Polling: Kopi favoritmu robusta atau liberika?",
-      "tanggal": "2027-01-09",
-      "teknik": "Arahan: 5 slide resolusi pelaku usaha",
-      "thumbnail": "assets/sabtu2-slide-1.jpg",
-      "referensi": [
-        "assets/sabtu2-slide-1.jpg",
-        "assets/sabtu2-slide-2.jpg",
-        "assets/sabtu2-slide-3.jpg",
-        "assets/sabtu2-slide-4.jpg",
-        "assets/sabtu2-slide-5.jpg"
-      ],
-      "format": "Carousel",
-      "caption": {
-        "facebook": "",
-        "instagram": "",
-        "tiktok": ""
-      },
-      "owner": ""
-    },
-    {
-      "aset": "Petugas + pemilik hewan",
-      "cta": "Konsultasi/lapor sebelum ekspor",
-      "hari": "Minggu",
-      "hook": "Kontes boleh, jualan jangan",
-      "isi": "Perbarantin 11/2024 pameran/kontes",
-      "jam": "19.00",
-      "judul": "Kontes boleh, jualan jangan",
-      "pilar": "Benteng Hayati Sumsel",
-      "status": "Ide",
-      "story": "Polling: Kopi favoritmu robusta atau liberika?",
-      "tanggal": "2027-01-10",
-      "teknik": "Arahan: 5 adegan sketsa hewan kontes",
-      "thumbnail": "assets/minggu2-reels-1.jpg",
-      "referensi": [
-        "assets/minggu2-reels-1.jpg",
-        "assets/minggu2-reels-2.jpg",
-        "assets/minggu2-reels-3.jpg",
-        "assets/minggu2-reels-4.jpg",
-        "assets/minggu2-reels-5.jpg"
-      ],
-      "format": "Reels",
-      "caption": {
-        "facebook": "",
-        "instagram": "",
-        "tiktok": ""
-      },
-      "owner": ""
-    }
-  ],
-  "judul": "Rancangan Konten Karantina Sumsel",
-  "periode": "28 Desember 2026 – 10 Januari 2027",
-  "pilar": [
-    {
-      "isi": "Kewajiban dan cara melapor media pembawa bagi pelancong/pengirim: hewan, ikan, tumbuhan, produknya, oleh-oleh, hewan peliharaan, dokumen, alur pemeriksaan di bandara/pelabuhan. Untuk masyarakat/pengguna jasa. Tujuan: kepatuhan dan layanan.",
-      "nama": "1. Lapor Dulu, Jalan Lancar (signature)"
-    },
-    {
-      "isi": "Asal daerah, mutu, pemeriksaan, dan pasar tujuan komoditas Sumsel: kopi, karet, kelapa, sawit/PKE, kayu manis, udang OKI, patin, sarang burung walet, nanas Prabumulih, duku Komering, jeruk gerga. Untuk petani/UMKM/eksportir. Angka resmi + tahun wajib.",
-      "nama": "2. Komoditas Sumsel Mendunia"
-    },
-    {
-      "isi": "Pencegahan HPHK, HPIK, dan OPTK; operasi patuh, pengawasan lalulintas, temuan tanpa sertifikat, pemusnahan, biosekuriti. Kesadaran risiko tanpa menakut-nakuti.",
-      "nama": "3. Benteng Hayati Sumsel"
-    },
-    {
-      "isi": "Cerita dan bukti kerja petugas SMB II, Boom Baru, TAA, Silampari, dan kantor: pemeriksaan, sosialisasi, Klinik Ekspor, Go-Export, kolaborasi instansi, Sahabat Karantina. Foto aksi kegiatan, bukan foto bersama semua.",
-      "nama": "4. Petugas di Lapangan"
-    },
-    {
-      "isi": "Info layanan, jadwal/posko arus liburan dan mudik, Ramadan, Idul Fitri, Idul Adha, Imlek, Natal, hari besar; ucapan resmi memakai template pusat bila ada. Porsi promosi/seremonial minoritas.",
-      "nama": "5. Layanan dan Momen Sumsel"
-    }
-  ],
-  "sistem": [
-    {
-      "isi": "Foto asli full-bleed, judul sentence case kiri bawah, highlight kata kunci, garis kuning tipis, logo kecil, tanpa header/footer bar penuh.",
-      "nama": "A — Editorial Lapangan (cover)"
-    },
-    {
-      "isi": "Latar putih/krem lega, pill kategori, angka raksasa + label kecil, kartu maks 4, nomor slide + garis progres. Untuk syarat, prosedur, data.",
-      "nama": "B — Sistem Data Tenang (isi)"
-    },
-    {
-      "isi": "Latar hijau sangat tua polos, kapital kondensasi krem + satu kata script kuning, satu objek cut-out, ruang negatif besar, nomor poin raksasa.",
-      "nama": "C — Hook Tipografi (isi)"
-    }
-  ],
-  "teknik": [
-    {
-      "jangan": "Maks ±6 label; foto sumber harus bersih.",
-      "n": 1,
-      "nama": "Diagram objek berlabel garis titik",
-      "pakai": "Label komoditas/gejala hama/kemasan/dokumen, tutup pita data.",
-      "sumber": "@bps_statistics"
-    },
-    {
-      "jangan": "Jangan stempel dokumen resmi asli seolah putusan hukum.",
-      "n": 2,
-      "nama": "Stempel + screenshot bukti di mockup HP",
-      "pakai": "Hoaks/impor ilegal/dokumen palsu.",
-      "sumber": "@ojkindonesia"
-    },
-    {
-      "jangan": "Tanpa mempermalukan orang/usaha, tanpa clickbait.",
-      "n": 3,
-      "nama": "Before-after belah sobek + stiker X/centang",
-      "pakai": "Boleh vs dilarang, prosedur benar vs salah.",
-      "sumber": "@wealth"
-    },
-    {
-      "jangan": "Tandai ilustrasi; tanpa segel/tanda tangan menyerupai sertifikat asli.",
-      "n": 4,
-      "nama": "Tiket / boarding pass",
-      "pakai": "Perjalanan sertifikasi asal→periksa→tujuan, perforasi + stub.",
-      "sumber": "@grafik.media"
-    },
-    {
-      "jangan": "Jangan untuk teks hukum padat.",
-      "n": 5,
-      "nama": "Tekstur kertas + stabilo + serif",
-      "pakai": "Peraturan/SOP/ucapan, satu frasa disorot per slide.",
-      "sumber": "@ojkindonesia"
-    },
-    {
-      "jangan": "Bukan untuk berita mendesak sekali tayang.",
-      "n": 6,
-      "nama": "Zona judul hijau tua + kicker nomor seri",
-      "pakai": "Seri bernomor mis. Komoditas 01/12, foto bersih tanpa teks.",
-      "sumber": "@thedieline"
-    },
-    {
-      "jangan": "Peta skematis harus diberi label, jangan menyesatkan geografi.",
-      "n": 7,
-      "nama": "Kolase strip foto di atas peta samar",
-      "pakai": "Perjalanan ekspor/pengawasan antarwilayah.",
-      "sumber": "@barantin_ri"
-    },
-    {
-      "jangan": "Jangan sepadat dashboard; teks harus terbaca di HP.",
-      "n": 8,
-      "nama": "Bento dashboard maks 4 kartu",
-      "pakai": "Rekap data bulanan.",
-      "sumber": "@bank_indonesia"
-    },
-    {
-      "jangan": "Jangan neon, jangan wajah pejabat/korban.",
-      "n": 9,
-      "nama": "Duotone hijau redam + halftone",
-      "pakai": "Samakan foto lapangan lemah, tandai seri peringatan; B/W + satu warna untuk penindakan.",
-      "sumber": "@futurism / @barantin_ri"
-    },
-    {
-      "jangan": "Penjelasan wajib di slide 2 + caption; ritme jangan mengalahkan berita mendesak.",
-      "n": 10,
-      "nama": "Ritme warna grid + poster satu kata",
-      "pakai": "Urutan A foto/B krem/C hijau berulang; cover WASPADA/DITAHAN sesekali.",
-      "sumber": "@nicogscollection"
-    }
-  ]
+ "judul": "Rancangan Konten Karantina Sumsel",
+ "periode": "28 Desember 2026 – 10 Januari 2027",
+ "hari": [
+  {
+   "aset": "Slide v2 + caption siap; ganti logo resmi/foto asli bila ada",
+   "cta": "Konsultasi/lapor sebelum ekspor",
+   "hari": "Senin",
+   "hook": "Kopi Sumsel, dari kebun kita ke cangkir dunia",
+   "isi": "Kopi robusta IG Semendo, Empat Lawang, Pagar Alam, OKU Selatan + liberika. Ekspor Pasal 34 UU 21/2019: sertifikat kesehatan tumbuhan, tempat pengeluaran ditetapkan, lapor & serahkan ke pejabat; pembebasan bila bebas OPTK.",
+   "jam": "19.00",
+   "judul": "Komoditas Sumsel Mendunia: Kopi",
+   "pilar": "Komoditas Sumsel Mendunia",
+   "status": "Review",
+   "story": "Polling: Kopi favoritmu robusta atau liberika?",
+   "tanggal": "28 Des 2026",
+   "teknik": "Carousel 6 slide A cover + B/C isi (sudah jadi v2). Arahan: 6 slide: hook, 4 daerah IG, liberika, 3 kewajiban ekspor Pasal 34, pemeriksaan dokumen+kesehatan tumbuhan, CTA konsultasi. Jangan janji pasti dilepas.",
+   "thumbnail": "assets/senin-slide-1.jpg",
+   "referensi": [
+    "assets/senin-slide-1.jpg",
+    "assets/senin-slide-2.jpg",
+    "assets/senin-slide-3.jpg",
+    "assets/senin-slide-4.jpg",
+    "assets/senin-slide-5.jpg",
+    "assets/senin-slide-6.jpg"
+   ],
+   "format": "Carousel",
+   "caption": {
+    "facebook": "Kopi Sumsel mendunia, dari kebun kita ke cangkir dunia. Sebelum ekspor, penuhi Pasal 34 UU 21/2019: sertifikat kesehatan tumbuhan, lewat tempat pengeluaran yang ditetapkan, lapor dan serahkan ke Pejabat Karantina. Punya kopi siap ekspor? Konsultasi dan lapor dulu ke Karantina Sumsel.",
+    "instagram": "Kopi Sumsel mendunia, dari kebun kita ke cangkir dunia. Sebelum ekspor, penuhi Pasal 34 UU 21/2019: sertifikat kesehatan tumbuhan, lewat tempat pengeluaran yang ditetapkan, lapor dan serahkan ke Pejabat Karantina. Punya kopi siap ekspor? Konsultasi dan lapor dulu ke Karantina Sumsel.",
+    "tiktok": "Kopi Sumsel mendunia, dari kebun kita ke cangkir dunia. Sebelum ekspor, penuhi Pasal 34 UU 21/2019: sertifikat kesehatan tumbuhan, lewat tempat pengeluaran yang ditetapkan, lapor dan serahkan ke Pejabat Karantina. Punya kopi siap ekspor? Konsultasi dan lapor dulu ke Karantina Sumsel."
+   },
+   "owner": ""
+  },
+  {
+   "aset": "Foto pemeriksaan bagasi asli",
+   "cta": "Simpan",
+   "hari": "Selasa",
+   "hook": "Koper sama, nasib beda",
+   "isi": "Antar-area Pasal 35 UU 21/2019: media pembawa hewan/ikan/tumbuhan & produknya wajib sertifikat kesehatan, lewat tempat ditetapkan, lapor & serahkan. Dokumen belum lengkap bisa ditahan Pasal 44.",
+   "jam": "12.15",
+   "judul": "Beda nasib di bandara",
+   "pilar": "Lapor Dulu, Jalan Lancar",
+   "status": "Ide",
+   "story": "—",
+   "tanggal": "29 Des 2026",
+   "teknik": "Before-after belah sobek X/centang (teknik 3). Arahan: 6 adegan: hook koper, tanpa lapor ditahan, lapor diperiksa, jenis media pembawa, 3 kewajiban Pasal 35, CTA. Nada edukasi, bukan menakut-nakuti.",
+   "thumbnail": "assets/selasa-reels-1.jpg",
+   "referensi": [
+    "assets/selasa-reels-1.jpg",
+    "assets/selasa-reels-2.jpg",
+    "assets/selasa-reels-3.jpg",
+    "assets/selasa-reels-4.jpg",
+    "assets/selasa-reels-5.jpg",
+    "assets/selasa-reels-6.jpg"
+   ],
+   "format": "Reels",
+   "caption": {
+    "facebook": "Koper sama, nasib bisa beda. Bawa hewan, ikan, tumbuhan atau produknya antar-area? Pasal 35 UU 21/2019 mewajibkan sertifikat kesehatan, lewat tempat yang ditetapkan, dan lapor ke Pejabat Karantina. Lapor dulu, perjalanan lebih tenang.",
+    "instagram": "Koper sama, nasib bisa beda. Bawa hewan, ikan, tumbuhan atau produknya antar-area? Pasal 35 UU 21/2019 mewajibkan sertifikat kesehatan, lewat tempat yang ditetapkan, dan lapor ke Pejabat Karantina. Lapor dulu, perjalanan lebih tenang.",
+    "tiktok": "Koper sama, nasib bisa beda. Bawa hewan, ikan, tumbuhan atau produknya antar-area? Pasal 35 UU 21/2019 mewajibkan sertifikat kesehatan, lewat tempat yang ditetapkan, dan lapor ke Pejabat Karantina. Lapor dulu, perjalanan lebih tenang."
+   },
+   "owner": ""
+  },
+  {
+   "aset": "Foto komoditas bersih untuk cut-out label",
+   "cta": "Ragu? Tanya petugas sebelum berangkat",
+   "hari": "Rabu",
+   "hook": "Gacor di arena, tertib di perjalanan",
+   "isi": "Riding wave Kicau Mania Desember 2026: burung antar-daerah/kontes Pasal 35 UU 21/2019, sertifikat kesehatan, lewat tempat ditetapkan, lapor Pejabat Karantina; kontes Perbarantin 11/2024; satwa dilindungi bukan dipelihara/dilombakan",
+   "jam": "19.00",
+   "judul": "Gacor di arena, tertib di perjalanan",
+   "pilar": "Benteng Hayati Sumsel",
+   "status": "Ide",
+   "story": "Q&A tanya petugas",
+   "tanggal": "30 Des 2026",
+   "teknik": "Reels lucu riding wave Kicau Mania. Arahan: Reels lucu 6 adegan, hook 3 detik, audio library resmi platform bila tersedia untuk akun resmi, jangan unduh-unggah ulang lagu",
+   "thumbnail": "assets/rabu-kicau-1.jpg",
+   "referensi": [
+    "assets/rabu-kicau-1.jpg",
+    "assets/rabu-kicau-2.jpg",
+    "assets/rabu-kicau-3.jpg",
+    "assets/rabu-kicau-4.jpg",
+    "assets/rabu-kicau-5.jpg",
+    "assets/rabu-kicau-6.jpg"
+   ],
+   "format": "Reels",
+   "caption": {
+    "facebook": "Gacor di arena, tertib di perjalanan 🐦 Mau bawa burung antar-daerah atau ikut kontes? Siapkan sertifikat kesehatan, lewat tempat yang ditetapkan, dan lapor ke Pejabat Karantina. Satwa dilindungi bukan untuk dipelihara atau dilombakan. Lapor dulu, baru gacor di arena. #KarantinaSumsel #JagaHayatiJagaMasaDepan #KitoPacak",
+    "instagram": "Gacor di arena, tertib di perjalanan 🐦 Mau bawa burung antar-daerah atau ikut kontes? Siapkan sertifikat kesehatan, lewat tempat yang ditetapkan, dan lapor ke Pejabat Karantina. Satwa dilindungi bukan untuk dipelihara atau dilombakan. Lapor dulu, baru gacor di arena. #KarantinaSumsel #JagaHayatiJagaMasaDepan #KitoPacak",
+    "tiktok": "Gacor di arena, tertib di perjalanan 🐦 Mau bawa burung antar-daerah atau ikut kontes? Siapkan sertifikat kesehatan, lewat tempat yang ditetapkan, dan lapor ke Pejabat Karantina. Satwa dilindungi bukan untuk dipelihara atau dilombakan. Lapor dulu, baru gacor di arena. #KarantinaSumsel #JagaHayatiJagaMasaDepan #KitoPacak"
+   },
+   "owner": ""
+  },
+  {
+   "aset": "Foto/video kegiatan 2026 + data rekap terverifikasi",
+   "cta": "Terima kasih + ajakan lapor di 2027",
+   "hari": "Kamis",
+   "hook": "2026, Sumsel kami jaga bareng",
+   "isi": "Kaleidoskop tanpa angka karangan: cegah HPHK/HPIK/OPTK, sertifikasi antar-area & ekspor, pengawasan tempat ditetapkan, peran masyarakat melapor.",
+   "jam": "20.00",
+   "judul": "Kaleidoskop 2026",
+   "pilar": "Layanan dan Momen Sumsel",
+   "status": "Ide",
+   "story": "—",
+   "tanggal": "31 Des 2026",
+   "teknik": "Reel kaleidoskop + carousel bento maks 4 kartu (teknik 8). Arahan: 6 adegan: hook, pencegahan, layanan sertifikasi, pengawasan, sahabat karantina, terima kasih 2027 lapor dulu. Data tahun hanya dari rekap terverifikasi.",
+   "thumbnail": "assets/kamis-reels-1.jpg",
+   "referensi": [
+    "assets/kamis-reels-1.jpg",
+    "assets/kamis-reels-2.jpg",
+    "assets/kamis-reels-3.jpg",
+    "assets/kamis-reels-4.jpg",
+    "assets/kamis-reels-5.jpg",
+    "assets/kamis-reels-6.jpg"
+   ],
+   "format": "Reels",
+   "caption": {
+    "facebook": "2026, Sumsel kami jaga bareng. Terima kasih Sahabat Karantina yang sudah melapor dan mematuhi ketentuan. Di 2027, lapor dulu sebelum media pembawa dilalulintaskan.",
+    "instagram": "2026, Sumsel kami jaga bareng. Terima kasih Sahabat Karantina yang sudah melapor dan mematuhi ketentuan. Di 2027, lapor dulu sebelum media pembawa dilalulintaskan.",
+    "tiktok": "2026, Sumsel kami jaga bareng. Terima kasih Sahabat Karantina yang sudah melapor dan mematuhi ketentuan. Di 2027, lapor dulu sebelum media pembawa dilalulintaskan."
+   },
+   "owner": ""
+  },
+  {
+   "aset": "Template resmi tim pusat bila ada",
+   "cta": "—",
+   "hari": "Jumat",
+   "hook": "Selamat tahun baru, Sahabat Karantina",
+   "isi": "Ucapan tahun baru + makna hayati dijaga: cegah masuk/keluar/tersebarnya HPHK, HPIK, OPTK (Pasal 1). Cek template resmi tim pusat dulu.",
+   "jam": "08.00",
+   "judul": "Tahun baru, hayati tetap dijaga",
+   "pilar": "Layanan dan Momen Sumsel",
+   "status": "Ide",
+   "story": "Ucapan + stiker lokasi satpel",
+   "tanggal": "1 Jan 2027",
+   "teknik": "Tekstur kertas + stabilo + serif (teknik 5). Arahan: 3 slide kertas-serif: ucapan, hayati tetap dijaga, CTA lapor sebelum berangkat.",
+   "thumbnail": "assets/jumat-slide-1.jpg",
+   "referensi": [
+    "assets/jumat-slide-1.jpg",
+    "assets/jumat-slide-2.jpg",
+    "assets/jumat-slide-3.jpg"
+   ],
+   "format": "Carousel",
+   "caption": {
+    "facebook": "Selamat tahun baru, Sahabat Karantina. Tahun baru, hayati tetap dijaga. Bawa media pembawa? Lapor karantina dulu, perjalanan aman.",
+    "instagram": "Selamat tahun baru, Sahabat Karantina. Tahun baru, hayati tetap dijaga. Bawa media pembawa? Lapor karantina dulu, perjalanan aman.",
+    "tiktok": "Selamat tahun baru, Sahabat Karantina. Tahun baru, hayati tetap dijaga. Bawa media pembawa? Lapor karantina dulu, perjalanan aman."
+   },
+   "owner": ""
+  },
+  {
+   "aset": "Foto kebun/produk karet asli",
+   "cta": "Pelaku usaha konsultasi",
+   "hari": "Sabtu",
+   "hook": "Dari kebun karet Sumsel, ke pabrik dunia",
+   "isi": "Karet ekspor Pasal 34 UU 21/2019: sertifikat kesehatan tumbuhan/fitosanitari, tempat pengeluaran ditetapkan, lapor & serahkan; pemeriksaan deteksi OPTK.",
+   "jam": "10.00",
+   "judul": "Komoditas 02: Karet Sumsel",
+   "pilar": "Komoditas Sumsel Mendunia",
+   "status": "Ide",
+   "story": "—",
+   "tanggal": "2 Jan 2027",
+   "teknik": "Zona judul hijau tua + kicker KOMODITAS 02/12 (teknik 6), satu slide tiket ekspor (teknik 4). Arahan: 5 adegan: hook kebun ke pabrik dunia, sadap, lapor di tempat pengeluaran, pemeriksaan & sertifikat, CTA konsultasi pelaku usaha.",
+   "thumbnail": "assets/sabtu-reels-1.jpg",
+   "referensi": [
+    "assets/sabtu-reels-1.jpg",
+    "assets/sabtu-reels-2.jpg",
+    "assets/sabtu-reels-3.jpg",
+    "assets/sabtu-reels-4.jpg",
+    "assets/sabtu-reels-5.jpg"
+   ],
+   "format": "Reels",
+   "caption": {
+    "facebook": "Dari kebun karet Sumsel ke pabrik dunia. Sebelum kirim/ekspor, penuhi ketentuan Pasal 34 UU 21/2019 dan konsultasikan ke Karantina Sumsel.",
+    "instagram": "Dari kebun karet Sumsel ke pabrik dunia. Sebelum kirim/ekspor, penuhi ketentuan Pasal 34 UU 21/2019 dan konsultasikan ke Karantina Sumsel.",
+    "tiktok": "Dari kebun karet Sumsel ke pabrik dunia. Sebelum kirim/ekspor, penuhi ketentuan Pasal 34 UU 21/2019 dan konsultasikan ke Karantina Sumsel."
+   },
+   "owner": ""
+  },
+  {
+   "aset": "Mockup HP ilustrasi",
+   "cta": "Cek kanal resmi @karantinasumateraselatan",
+   "hari": "Minggu",
+   "hook": "Dapat info begini? Cek dulu",
+   "isi": "Waspada info palsu: cek kanal resmi. Info benar: Pasal 33 impor, 34 ekspor, 35 antar-area, tiga kewajiban yang sama.",
+   "jam": "19.00",
+   "judul": "WASPADA: jangan asal percaya info karantina",
+   "pilar": "Benteng Hayati Sumsel",
+   "status": "Ide",
+   "story": "Kuis mitos/fakta 3 soal",
+   "tanggal": "3 Jan 2027",
+   "teknik": "Poster satu kata (teknik 10) + stempel & screenshot bukti mockup HP (teknik 2). Arahan: 5 slide: poster WASPADA, contoh pesan ilustrasi, jangan teruskan, ringkasan Pasal 33/34/35, CTA cek akun resmi.",
+   "thumbnail": "assets/minggu-slide-1.jpg",
+   "referensi": [
+    "assets/minggu-slide-1.jpg",
+    "assets/minggu-slide-2.jpg",
+    "assets/minggu-slide-3.jpg",
+    "assets/minggu-slide-4.jpg",
+    "assets/minggu-slide-5.jpg"
+   ],
+   "format": "Carousel",
+   "caption": {
+    "facebook": "Dapat info karantina yang meragukan? Cek dulu di kanal resmi sebelum diteruskan. Ketentuan intinya ada di Pasal 33, 34, dan 35 UU 21/2019.",
+    "instagram": "Dapat info karantina yang meragukan? Cek dulu di kanal resmi sebelum diteruskan. Ketentuan intinya ada di Pasal 33, 34, dan 35 UU 21/2019.",
+    "tiktok": "Dapat info karantina yang meragukan? Cek dulu di kanal resmi sebelum diteruskan. Ketentuan intinya ada di Pasal 33, 34, dan 35 UU 21/2019."
+   },
+   "owner": ""
+  },
+  {
+   "aset": "Petugas + warga, segel contoh bukan dokumen asli",
+   "cta": "Konsultasi/lapor sebelum ekspor",
+   "hari": "Senin",
+   "hook": "Segelnya jangan dibuka, bestie",
+   "isi": "Perbarantin 9/2024 Pasal 12-13: segel tanda pengaman bernomor, hanya pejabat membuka",
+   "jam": "19.00",
+   "judul": "Segelnya jangan dibuka, bestie",
+   "pilar": "Lapor Dulu, Jalan Lancar",
+   "status": "Ide",
+   "story": "Polling: Kopi favoritmu robusta atau liberika?",
+   "tanggal": "2027-01-04",
+   "teknik": "Arahan: 6 adegan sketsa freeze-frame, punchline tengah, edukasi segel di akhir",
+   "thumbnail": "assets/senin2-reels-1.jpg",
+   "referensi": [
+    "assets/senin2-reels-1.jpg",
+    "assets/senin2-reels-2.jpg",
+    "assets/senin2-reels-3.jpg",
+    "assets/senin2-reels-4.jpg",
+    "assets/senin2-reels-5.jpg",
+    "assets/senin2-reels-6.jpg"
+   ],
+   "format": "Reels",
+   "caption": {
+    "facebook": "",
+    "instagram": "",
+    "tiktok": ""
+   },
+   "owner": ""
+  },
+  {
+   "aset": "Referensi lengkap 5 slide",
+   "cta": "Konsultasi/lapor sebelum ekspor",
+   "hari": "Selasa",
+   "hook": "Yang tidak boleh ikut pulang",
+   "isi": "Media pembawa dilarang Perbarantin 2/2025",
+   "jam": "12.15",
+   "judul": "Yang tidak boleh ikut pulang",
+   "pilar": "Benteng Hayati Sumsel",
+   "status": "Ide",
+   "story": "Polling: Kopi favoritmu robusta atau liberika?",
+   "tanggal": "2027-01-05",
+   "teknik": "Arahan: 5 slide daftar dilarang + alasan HPHK/HPIK/OPTK",
+   "thumbnail": "assets/selasa2-slide-1.jpg",
+   "referensi": [
+    "assets/selasa2-slide-1.jpg",
+    "assets/selasa2-slide-2.jpg",
+    "assets/selasa2-slide-3.jpg",
+    "assets/selasa2-slide-4.jpg",
+    "assets/selasa2-slide-5.jpg"
+   ],
+   "format": "Carousel",
+   "caption": {
+    "facebook": "",
+    "instagram": "",
+    "tiktok": ""
+   },
+   "owner": ""
+  },
+  {
+   "aset": "Kucing/pet cargo, petugas",
+   "cta": "Konsultasi/lapor sebelum ekspor",
+   "hari": "Rabu",
+   "hook": "Kucingku introvert, tetap harus lapor",
+   "isi": "Kirim hewan kesayangan antar-area Pasal 35 UU 21/2019",
+   "jam": "19.00",
+   "judul": "Kucingku introvert, tetap harus lapor",
+   "pilar": "Lapor Dulu, Jalan Lancar",
+   "status": "Ide",
+   "story": "Polling: Kopi favoritmu robusta atau liberika?",
+   "tanggal": "2027-01-06",
+   "teknik": "Arahan: 6 adegan pet cargo + checklist sertifikat kesehatan",
+   "thumbnail": "assets/rabu2-reels-1.jpg",
+   "referensi": [
+    "assets/rabu2-reels-1.jpg",
+    "assets/rabu2-reels-2.jpg",
+    "assets/rabu2-reels-3.jpg",
+    "assets/rabu2-reels-4.jpg",
+    "assets/rabu2-reels-5.jpg",
+    "assets/rabu2-reels-6.jpg"
+   ],
+   "format": "Reels",
+   "caption": {
+    "facebook": "",
+    "instagram": "",
+    "tiktok": ""
+   },
+   "owner": ""
+  },
+  {
+   "aset": "Referensi lengkap 5 slide",
+   "cta": "Konsultasi/lapor sebelum ekspor",
+   "hari": "Kamis",
+   "hook": "Kamu pikir biaya karantina mahal?",
+   "isi": "PNBP PMK 27/2024 transparan",
+   "jam": "19.00",
+   "judul": "Kamu pikir biaya karantina mahal?",
+   "pilar": "Layanan dan Momen Sumsel",
+   "status": "Ide",
+   "story": "Polling: Kopi favoritmu robusta atau liberika?",
+   "tanggal": "2027-01-07",
+   "teknik": "Arahan: 5 slide tarif resmi, jangan karang angka, cek tarif komoditas",
+   "thumbnail": "assets/kamis2-slide-1.jpg",
+   "referensi": [
+    "assets/kamis2-slide-1.jpg",
+    "assets/kamis2-slide-2.jpg",
+    "assets/kamis2-slide-3.jpg",
+    "assets/kamis2-slide-4.jpg",
+    "assets/kamis2-slide-5.jpg"
+   ],
+   "format": "Carousel",
+   "caption": {
+    "facebook": "",
+    "instagram": "",
+    "tiktok": ""
+   },
+   "owner": ""
+  },
+  {
+   "aset": "Kostum sederhana",
+   "cta": "Konsultasi/lapor sebelum ekspor",
+   "hari": "Jumat",
+   "hook": "POV: kamu hama gudang",
+   "isi": "Pemeriksaan deteksi OPTK Pasal 37-40",
+   "jam": "12.15",
+   "judul": "POV: kamu hama gudang",
+   "pilar": "Petugas di Lapangan",
+   "status": "Ide",
+   "story": "Polling: Kopi favoritmu robusta atau liberika?",
+   "tanggal": "2027-01-08",
+   "teknik": "Arahan: 6 adegan POV lucu, petugas kaca pembesar",
+   "thumbnail": "assets/jumat2-reels-1.jpg",
+   "referensi": [
+    "assets/jumat2-reels-1.jpg",
+    "assets/jumat2-reels-2.jpg",
+    "assets/jumat2-reels-3.jpg",
+    "assets/jumat2-reels-4.jpg",
+    "assets/jumat2-reels-5.jpg",
+    "assets/jumat2-reels-6.jpg"
+   ],
+   "format": "Reels",
+   "caption": {
+    "facebook": "",
+    "instagram": "",
+    "tiktok": ""
+   },
+   "owner": ""
+  },
+  {
+   "aset": "Referensi lengkap 5 slide",
+   "cta": "Konsultasi/lapor sebelum ekspor",
+   "hari": "Sabtu",
+   "hook": "Resolusi 2027: naik kelas ekspor",
+   "isi": "Ekspor Pasal 34, komoditas Sumsel",
+   "jam": "10.00",
+   "judul": "Resolusi 2027: naik kelas ekspor",
+   "pilar": "Komoditas Sumsel Mendunia",
+   "status": "Ide",
+   "story": "Polling: Kopi favoritmu robusta atau liberika?",
+   "tanggal": "2027-01-09",
+   "teknik": "Arahan: 5 slide resolusi pelaku usaha",
+   "thumbnail": "assets/sabtu2-slide-1.jpg",
+   "referensi": [
+    "assets/sabtu2-slide-1.jpg",
+    "assets/sabtu2-slide-2.jpg",
+    "assets/sabtu2-slide-3.jpg",
+    "assets/sabtu2-slide-4.jpg",
+    "assets/sabtu2-slide-5.jpg"
+   ],
+   "format": "Carousel",
+   "caption": {
+    "facebook": "",
+    "instagram": "",
+    "tiktok": ""
+   },
+   "owner": ""
+  },
+  {
+   "aset": "Petugas + pemilik hewan",
+   "cta": "Konsultasi/lapor sebelum ekspor",
+   "hari": "Minggu",
+   "hook": "Kontes boleh, jualan jangan",
+   "isi": "Perbarantin 11/2024 pameran/kontes",
+   "jam": "19.00",
+   "judul": "Kontes boleh, jualan jangan",
+   "pilar": "Benteng Hayati Sumsel",
+   "status": "Ide",
+   "story": "Polling: Kopi favoritmu robusta atau liberika?",
+   "tanggal": "2027-01-10",
+   "teknik": "Arahan: 5 adegan sketsa hewan kontes",
+   "thumbnail": "assets/minggu2-reels-1.jpg",
+   "referensi": [
+    "assets/minggu2-reels-1.jpg",
+    "assets/minggu2-reels-2.jpg",
+    "assets/minggu2-reels-3.jpg",
+    "assets/minggu2-reels-4.jpg",
+    "assets/minggu2-reels-5.jpg"
+   ],
+   "format": "Reels",
+   "caption": {
+    "facebook": "",
+    "instagram": "",
+    "tiktok": ""
+   },
+   "owner": ""
+  }
+ ]
 }
