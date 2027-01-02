@@ -111,6 +111,31 @@ table.list img{width:44px;height:55px;object-fit:cover;border-radius:8px;display
 .cek{display:flex;flex-wrap:wrap;gap:4px 16px;margin:6px 0}
 .cek label{font-size:14px;display:flex;gap:8px;align-items:center;min-height:44px}
 .cek input[type=checkbox]{width:20px;height:20px;flex:0 0 20px}
+
+/* Navigasi aplikasi: sidebar kiri di desktop, bottom navigation di HP */
+.sisi{background:var(--hijau);color:#fff}
+.sisi .merek{padding:22px 20px 6px}
+.sisi .merek .org{color:var(--kuning-2);font-weight:700;font-size:13px;margin:0}
+.sisi .merek b{display:block;font-size:19px;line-height:1.25;margin-top:2px}
+.sisi nav{display:flex;flex-direction:column;gap:6px;padding:16px 14px;margin:0;flex-wrap:nowrap}
+.sisi nav button{display:flex;align-items:center;gap:12px;width:100%;min-height:52px;padding:10px 14px;border:0;border-radius:12px;background:transparent;color:#E4EFE7;font:inherit;font-size:16px;font-weight:700;cursor:pointer;text-align:left}
+.sisi nav button:hover{background:var(--hijau-2)}
+.sisi nav button.aktif{background:var(--kuning);color:var(--hijau)}
+.sisi nav .ikon{flex:0 0 24px;width:24px;height:24px;display:grid;place-items:center}
+.sisi nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.sisi .sisi-catatan{padding:4px 20px 20px;color:#C9DCCF;font-size:13px;margin:0}
+@media(min-width:861px){
+  .sisi{position:fixed;inset:0 auto 0 0;width:236px;z-index:40;overflow-y:auto;border-right:6px solid var(--kuning)}
+  .utama{margin-left:236px}
+}
+@media(max-width:860px){
+  .sisi{position:fixed;left:0;right:0;bottom:0;z-index:40;border-top:4px solid var(--kuning);box-shadow:0 -6px 24px rgba(11,61,46,.28);padding-bottom:env(safe-area-inset-bottom)}
+  .sisi .merek,.sisi .sisi-catatan{display:none}
+  .sisi nav{flex-direction:row;gap:2px;padding:6px 8px}
+  .sisi nav button{flex:1 1 0;flex-direction:column;justify-content:center;gap:3px;min-height:62px;padding:7px 2px;font-size:12.5px;text-align:center;border-radius:12px}
+  main{padding-bottom:24px}
+  footer{padding-bottom:calc(104px + env(safe-area-inset-bottom))}
+}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .duakol{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
 @media(max-width:640px){.duakol{grid-template-columns:1fr}}
@@ -417,7 +442,7 @@ function eksporCsv(){
 function tampil(d){
   D=normalisasi(d);
   const ritme=D.hari.map((h,i)=>`<button type="button" class="${esc((h.format||"").toLowerCase())}" data-ritme="${i}" aria-label="${esc(h.hari)}, ${esc(h.tanggal)}, ${esc(h.format||"konten")}: ${esc(h.judul)}"><b>${esc(h.hari.slice(0,3))}</b><span>${esc(h.format||"—")}</span></button>`).join("");
-  document.getElementById("isi").innerHTML=`
+  document.getElementById("isi").innerHTML=`<aside class="sisi"><div class="merek"><p class="org">Karantina Sumatera Selatan</p><b>Rancangan Konten</b></div><nav aria-label="Navigasi utama rancangan"><button type="button" data-view="kalender"><span class="ikon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span>Kalender</span></button><button type="button" data-view="list"><span class="ikon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="4" cy="6" r="1" fill="currentColor"/><circle cx="4" cy="12" r="1" fill="currentColor"/><circle cx="4" cy="18" r="1" fill="currentColor"/></svg></span><span>List</span></button><button type="button" data-view="board"><span class="ikon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="10" y="4" width="5" height="11" rx="1"/><rect x="17" y="4" width="4" height="14" rx="1"/></svg></span><span>Board</span></button><button type="button" data-view="grid"><span class="ikon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg></span><span>Grid</span></button><button type="button" id="btn-ke-filter"><span class="ikon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16M7 12h10M10 19h4"/></svg></span><span>Filter</span></button></nav><p class="sisi-catatan">Tim mengedit lewat spreadsheet Kalender Konten Humas; halaman ini tampilan bacanya.</p></aside><div class="utama">
   <header><p class="org">Karantina Sumatera Selatan</p><h1>${esc(d.judul)}</h1>
   <p>${esc(d.periode)}. Satu konten sehari untuk Sahabat Karantina, Carousel dan Reels bergantian.</p>
   <div class="ritme" aria-label="Urutan format konten per hari">${ritme}</div></header>
@@ -444,12 +469,6 @@ function tampil(d){
   
   <section id="tab-kalender">
     <div id="ringkasan"></div>
-    <div class="toolbar" role="group" aria-label="Pilihan tampilan">
-      <button class="btn kecil" data-view="kalender">Kalender</button>
-      <button class="btn kecil" data-view="list">List</button>
-      <button class="btn kecil" data-view="board">Board</button>
-      <button class="btn kecil" data-view="grid">Grid</button>
-    </div>
     <div class="filter">
       <label class="cari"><span>Cari konten</span><input type="search" id="f-cari" placeholder="Judul, hook, atau nama PIC"></label>
       <label><span>Platform</span><select id="f-platform"><option value="">Semua platform</option>${PLATFORM.map(([k,n])=>`<option value="${k}">${n}</option>`).join("")}</select></label>
@@ -460,10 +479,15 @@ function tampil(d){
     <p class="petunjuk-umum">Ketuk kartu atau hari pada urutan di atas untuk melihat referensi besar tiap slide atau adegan beserta captionnya. Garis kuning di kiri kartu menandai Reels, garis hijau menandai Carousel.</p>
     <div id="wadah-view"></div>
     </section></main>
-  <footer>#JagaHayati #JagaMasaDepan, <span class="merah">KITO PACAK!</span></footer>`;
+  <footer>#JagaHayati #JagaMasaDepan, <span class="merah">KITO PACAK!</span></footer></div>`;
   gambarUlang();
   document.querySelectorAll("[data-ritme]").forEach(b=>b.onclick=()=>bukaDetail(+b.dataset.ritme));
   document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{F.view=b.dataset.view;gambarUlang();});
+  document.getElementById("btn-ke-filter").onclick=()=>{
+    const f=document.querySelector(".filter");
+    if(f){f.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
+    document.getElementById("f-periode").focus({preventScroll:true});}
+  };
   const ikat=(id,k,ev)=>document.getElementById(id).addEventListener(ev,e=>{F[k]=e.target.value;gambarUlang();});
   ikat("f-periode","periode","change");ikat("f-cari","cari","input");ikat("f-platform","platform","change");
   ikat("f-format","format","change");ikat("f-status","status","change");
