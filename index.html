@@ -179,7 +179,85 @@ async function enkripsiData(obj){
   const ct=await crypto.subtle.encrypt({name:"AES-GCM",iv},KUNCI,new TextEncoder().encode(JSON.stringify(obj,null,2)+"\n"));
   return JSON.stringify({v:1,alg:"AES-GCM",kdf:"PBKDF2-SHA256",iter:ITER,salt:bytesKeB64(GARAM),iv:bytesKeB64(iv),ct:bytesKeB64(new Uint8Array(ct))},null,2)+"\n";
 }
-function tandaiKotor(){kotor=true;const el=document.getElementById("status-simpan");if(el){el.className="kotor";el.textContent="Ada perubahan belum tersimpan ke GitHub.";}}
+/* Perubahan lokal: setiap edit langsung tersimpan sebagai diff per field di
+   localStorage browser ini, lalu diterapkan lagi di atas data.json terbaru
+   saat halaman dibuka ulang (cocok per tanggal+judul). Data bersama tetap
+   dari spreadsheet lewat sinkron; overlay ini hanya milik browser ini. */
+const KUNCI_LOKAL="rancangan-perubahan-lokal-v1";
+let DASAR=null;
+const IDENTITAS=new WeakMap();
+const klon=o=>JSON.parse(JSON.stringify(o));
+function kunciSlot(h){return (h.tanggal||"")+"|"+(h.judul||"");}
+function petaSlot(list){
+  const hitung={},peta=new Map();
+  for(const h of list){
+    const dasar=kunciSlot(h),n=hitung[dasar]||0;hitung[dasar]=n+1;
+    peta.set(n?dasar+"#"+n:dasar,h);
+  }
+  return peta;
+}
+function buatOverlay(dasarHari,hari){
+  const petaDasar=petaSlot(dasarHari),slots={},tambah=[],ada=new Set();
+  hari.forEach((h,i)=>{
+    const k=IDENTITAS.get(h);
+    if(!k||!petaDasar.has(k)){tambah.push({posisi:i,isi:klon(h)});return;}
+    ada.add(k);
+    const b=petaDasar.get(k),diff={};
+    for(const f of new Set([...Object.keys(b),...Object.keys(h)])){
+      if(JSON.stringify(b[f])!==JSON.stringify(h[f]))diff[f]=klon(h[f]);
+    }
+    if(Object.keys(diff).length)slots[k]=diff;
+  });
+  const hapus=[...petaDasar.keys()].filter(k=>!ada.has(k));
+  return {v:1,slots,tambah,hapus};
+}
+function overlayKosong(o){return !o||(!Object.keys(o.slots||{}).length&&!(o.tambah||[]).length&&!(o.hapus||[]).length);}
+function terapkanOverlay(data,o){
+  if(overlayKosong(o))return 0;
+  const peta=petaSlot(data.hari),kunciDari=new Map([...peta].map(([k,h])=>[h,k]));
+  let diterapkan=0;
+  for(const [k,diff] of Object.entries(o.slots||{})){
+    const h=peta.get(k);if(!h)continue;
+    for(const [f,v] of Object.entries(diff))h[f]=klon(v);
+    diterapkan++;
+  }
+  const hapus=new Set(o.hapus||[]);
+  const sebelum=data.hari.length;
+  data.hari=data.hari.filter(h=>!hapus.has(kunciDari.get(h)));
+  diterapkan+=sebelum-data.hari.length;
+  for(const t of o.tambah||[]){
+    const isi=klon(t.isi||t);
+    data.hari.splice(Math.min(t.posisi??data.hari.length,data.hari.length),0,isi);
+    diterapkan++;
+  }
+  return diterapkan;
+}
+function bacaOverlay(){
+  try{return JSON.parse(localStorage.getItem(KUNCI_LOKAL)||"null");}catch(_){return null;}
+}
+function labelLokal(ada){
+  const el=document.getElementById("status-simpan");
+  const btn=document.getElementById("btn-buang-lokal");
+  if(btn)btn.classList.toggle("sembunyi",!ada);
+  if(!el)return;
+  if(ada){el.className="ok";el.textContent="Tersimpan di browser ini \u2713 Untuk tim, ubah juga di spreadsheet Kalender Konten Humas.";}
+  else if(el.className==="ok"||el.className==="kotor"){el.className="";el.textContent="";}
+}
+function simpanLokal(){
+  if(!DASAR||!D)return false;
+  const o=buatOverlay(DASAR.hari,D.hari);
+  try{
+    if(overlayKosong(o))localStorage.removeItem(KUNCI_LOKAL);
+    else localStorage.setItem(KUNCI_LOKAL,JSON.stringify(o));
+  }catch(_){
+    const el=document.getElementById("status-simpan");
+    if(el){el.className="gagal";el.textContent="Browser ini menolak penyimpanan lokal, perubahan bisa hilang saat halaman ditutup.";}
+    return false;
+  }
+  labelLokal(!overlayKosong(o));
+  return !overlayKosong(o);
+}
+function tandaiKotor(){kotor=true;simpanLokal();}
 function normalisasi(d){
   delete d.sistem;delete d.teknik;delete d.pilar;delete d.cadangan;
   d.hari=(d.hari||[]).map(h=>{
@@ -441,6 +519,11 @@ function eksporCsv(){
 }
 function tampil(d){
   D=normalisasi(d);
+  DASAR=klon(D);
+  for(const [k,h] of petaSlot(D.hari))IDENTITAS.set(h,k);
+  const diterapkanLokal=terapkanOverlay(D,bacaOverlay());
+  if(diterapkanLokal)normalisasi(D);
+  kotor=diterapkanLokal>0;
   const ritme=D.hari.map((h,i)=>`<button type="button" class="${esc((h.format||"").toLowerCase())}" data-ritme="${i}" aria-label="${esc(h.hari)}, ${esc(h.tanggal)}, ${esc(h.format||"konten")}: ${esc(h.judul)}"><b>${esc(h.hari.slice(0,3))}</b><span>${esc(h.format||"—")}</span></button>`).join("");
   document.getElementById("isi").innerHTML=`<aside class="sisi"><div class="merek"><p class="org">Karantina Sumatera Selatan</p><b>Rancangan Konten</b></div><nav aria-label="Navigasi utama rancangan"><button type="button" data-view="kalender"><span class="ikon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span><span>Kalender</span></button><button type="button" data-view="list"><span class="ikon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13"/><circle cx="4" cy="6" r="1" fill="currentColor"/><circle cx="4" cy="12" r="1" fill="currentColor"/><circle cx="4" cy="18" r="1" fill="currentColor"/></svg></span><span>List</span></button><button type="button" data-view="board"><span class="ikon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="5" height="16" rx="1"/><rect x="10" y="4" width="5" height="11" rx="1"/><rect x="17" y="4" width="4" height="14" rx="1"/></svg></span><span>Board</span></button><button type="button" data-view="grid"><span class="ikon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></svg></span><span>Grid</span></button><button type="button" id="btn-ke-filter"><span class="ikon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16M7 12h10M10 19h4"/></svg></span><span>Filter</span></button></nav><p class="sisi-catatan">Tim mengedit lewat spreadsheet Kalender Konten Humas; halaman ini tampilan bacanya.</p></aside><div class="utama">
   <header><p class="org">Karantina Sumatera Selatan</p><h1>${esc(d.judul)}</h1>
@@ -448,9 +531,9 @@ function tampil(d){
   <div class="ritme" aria-label="Urutan format konten per hari">${ritme}</div></header>
   <main><p class="catatan-edit">Tim mengedit rancangan di spreadsheet Kalender Konten Humas. Halaman ini untuk membaca kalender, membuka referensi tiap slide atau adegan, dan menyalin caption.</p>
   <div class="toolbar">
-    <button class="btn kuning" id="btn-simpan">Simpan ke GitHub</button>
     <button class="btn" id="btn-tambah">+ Tambah konten</button>
     <button class="btn" id="btn-csv">Ekspor CSV</button>
+    <button class="btn kecil merah sembunyi" id="btn-buang-lokal">Buang perubahan lokal</button>
     <span id="status-simpan"></span>
   </div>
   <details><summary>Pengaturan lanjutan untuk pengelola halaman</summary><div class="panel-token" id="panel-token">
@@ -462,7 +545,8 @@ function tampil(d){
       <li>Generate, salin tokennya, tempel di bawah ini.</li>
     </ol>
     <input type="password" id="token" placeholder="Tempel token GitHub di sini" autocomplete="off">
-    <div class="aksi"><button class="btn kecil utama" id="btn-token">Simpan token di browser ini</button>
+    <div class="aksi"><button class="btn kecil kuning" id="btn-simpan">Simpan ke GitHub</button>
+    <button class="btn kecil utama" id="btn-token">Simpan token di browser ini</button>
     <button class="btn kecil merah" id="btn-lupa-token">Lupakan token</button>
     <span id="status-token"></span></div>
   </div></details>
@@ -480,6 +564,11 @@ function tampil(d){
     <div id="wadah-view"></div>
     </section></main>
   <footer>#JagaHayati #JagaMasaDepan, <span class="merah">KITO PACAK!</span></footer></div>`;
+  document.getElementById("f-periode").value=F.periode;
+  document.getElementById("f-cari").value=F.cari;
+  document.getElementById("f-platform").value=F.platform;
+  document.getElementById("f-format").value=F.format;
+  document.getElementById("f-status").value=F.status;
   gambarUlang();
   document.querySelectorAll("[data-ritme]").forEach(b=>b.onclick=()=>bukaDetail(+b.dataset.ritme));
   document.querySelectorAll("[data-view]").forEach(b=>b.onclick=()=>{F.view=b.dataset.view;gambarUlang();});
@@ -501,7 +590,7 @@ function tampil(d){
     if(aksi==="terapkan")terapkanForm(i);
     if(aksi==="duplikat")duplikat(i);
     if(aksi==="hapus"){
-      if(confirm("Hapus konten \""+D.hari[i].judul+"\"? Perubahan baru permanen sesudah Simpan ke GitHub.")){
+      if(confirm("Hapus konten \""+D.hari[i].judul+"\" di browser ini? Untuk tim, hapus juga di spreadsheet Kalender Konten Humas.")){
         D.hari.splice(i,1);tandaiKotor();gambarUlang();
       }
     }
@@ -537,7 +626,15 @@ function tampil(d){
     localStorage.removeItem("gh-token-rancangan");stToken();
   };
   document.getElementById("btn-simpan").onclick=simpanKeGitHub;
-  document.getElementById("gerbang").remove();
+  document.getElementById("btn-buang-lokal").onclick=()=>{
+    if(!confirm("Buang semua perubahan lokal di browser ini dan kembali ke data spreadsheet/GitHub apa adanya?"))return;
+    try{localStorage.removeItem(KUNCI_LOKAL);}catch(_){}
+    tampil(klon(DASAR));
+    const el=document.getElementById("status-simpan");
+    if(el){el.className="ok";el.textContent="Perubahan lokal dibuang. Tampilan mengikuti spreadsheet/GitHub.";}
+  };
+  labelLokal(diterapkanLokal>0);
+  const gerbang=document.getElementById("gerbang");if(gerbang)gerbang.remove();
   document.getElementById("isi").classList.remove("sembunyi");
 }
 async function payloadSimpan(sha){
@@ -550,7 +647,7 @@ async function payloadSimpan(sha){
 async function simpanKeGitHub(){
   const el=document.getElementById("status-simpan");
   const token=localStorage.getItem("gh-token-rancangan");
-  if(!token){el.className="gagal";el.textContent="Isi token GitHub dulu di panel di bawah tombol ini.";return;}
+  if(!token){el.className="gagal";el.textContent="Belum ada token pengelola, jadi belum tersimpan ke GitHub. Perubahanmu tetap tersimpan di browser ini; untuk tim, ubah juga di spreadsheet Kalender Konten Humas.";return;}
   el.className="";el.textContent="Menyimpan ke GitHub…";
   const headers={Authorization:"Bearer "+token,Accept:"application/vnd.github+json","X-GitHub-Api-Version":"2022-11-28"};
   try{
@@ -564,7 +661,13 @@ async function simpanKeGitHub(){
     if(!p.ok)throw new Error(p.status===409
       ?"Data berubah di GitHub sejak halaman dibuka (409). Muat ulang halaman, lalu ulangi editnya."
       :"Gagal menyimpan ("+p.status+").");
-    kotor=false;el.className="ok";
+    kotor=false;
+    try{localStorage.removeItem(KUNCI_LOKAL);}catch(_){}
+    DASAR=klon(D);
+    for(const [k,h] of petaSlot(D.hari))IDENTITAS.set(h,k);
+    const btnBuang=document.getElementById("btn-buang-lokal");
+    if(btnBuang)btnBuang.classList.add("sembunyi");
+    el.className="ok";
     el.textContent="Tersimpan ke GitHub ✓ Ruang Muse bisa menariknya lewat Sinkron GitHub.";
   }catch(err){el.className="gagal";el.textContent=err.message;}
 }
