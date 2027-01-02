@@ -10,4 +10,4 @@ Tim mengedit rancangan lewat spreadsheet Kalender Konten Humas. Halaman ini adal
 
 Urutan hari dan format di bagian atas halaman menunjukkan ritme Carousel dan Reels. Garis kuning di kiri kartu menandai Reels, garis hijau menandai Carousel. Ketuk kartu atau hari pada urutan tersebut untuk membuka referensi besar tiap slide atau adegan beserta captionnya. Filter di atas daftar dipakai untuk menyaring platform, format, periode, dan status, dan tampilan bisa diganti antara Kalender, List, Board, dan Grid.
 
-Layar password di awal hanya penghalang tampilan.
+Data rancangan di data.json terenkripsi AES-GCM dengan kunci turunan PBKDF2 dari password halaman; tanpa password yang benar isinya tidak terbaca. Gambar referensi di assets/ masih tampil apa adanya.
